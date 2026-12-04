@@ -1,0 +1,10 @@
+{
+  "name": "QUICKCART - Gaya",
+  "short_name": "QUICKCART",
+  "description": "Groceries and daily essentials in Gaya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7faf7",
+  "theme_color": "#16a34a",
+  "icons": []
+}
