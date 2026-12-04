@@ -18,9 +18,8 @@ jobs:
         run: |
           mkdir extracted
           unzip -q QUICKCART-Phone-APK-Build.zip -d extracted
-          cp -a extracted/quickcart-mvp/. .
+          rsync -a --exclude='.github/workflows/' extracted/quickcart-mvp/ ./
           rm -rf extracted
-          rm -f .github/workflows/android-apk.yml
 
       - name: Commit project files
         run: |
